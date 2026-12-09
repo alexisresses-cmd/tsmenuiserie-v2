@@ -33,8 +33,9 @@
      Trois réserves, à lever quand les informations manqueront moins :
      1. FAQPage reprend les cinq questions de la section #faq : toute
         modification doit rester mot pour mot identique au texte visible.
-     2. Pas d'AggregateRating : les deux avis n'ont pas de note chiffrée, et
-        inventer une note exposerait à une pénalité Google.
+     2. Pas de "review" ni d'AggregateRating : Google refuse plusieurs avis
+        sans note globale (erreur Search Console, déc. 2026), et inventer une
+        note exposerait à une pénalité. Les avis restent visibles en #avis.
      3. L'adresse retenue est Marsillargues (celle affichée sur le site).
         Les mentions légales indiquent un siège à Fontanès : le NAP doit
         être unifié ici, dans les mentions légales et sur Google Business.
@@ -215,25 +216,7 @@
             }
           }
         ]
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Nicolas Marty"
-          },
-          "reviewBody": "Le sur-mesure à un prix très raisonnable. Nous referons appel à lui sans hésiter."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Jean-Jacques Durand"
-          },
-          "reviewBody": "Un artisan passionné qui aime son métier, cela se voit dans chaque réalisation."
-        }
-      ]
+      }
     },
     {
       "@type": "WebSite",
