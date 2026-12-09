@@ -6,6 +6,10 @@
   const anime = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const DUREE = 1500;
 
+  // Le HTML porte le vrai chiffre (lu par les robots IA, qui n'exécutent pas
+  // le JS) ; on ne repart de 0 que si l'animation va réellement se jouer.
+  if (anime && 'IntersectionObserver' in window) compteurs.forEach(el => { el.textContent = 0; });
+
   function compter(el) {
     const cible = Number(el.dataset.counter) || 0;
     if (!anime) { el.textContent = cible; return; }

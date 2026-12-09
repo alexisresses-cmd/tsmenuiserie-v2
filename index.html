@@ -26,11 +26,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400&family=Jost:wght@500;600&family=Roboto:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="/assets/css/style.css">
+<!-- Photo du bandeau = élément LCP. Posée en background CSS, le navigateur ne
+     la découvrirait qu'après le CSS : on l'annonce dès le HTML. -->
+<link rel="preload" as="image" href="/assets/img/banniere-01.webp" type="image/webp" fetchpriority="high">
 <!-- Données structurées (phase 7).
      Trois réserves, à lever quand les informations manqueront moins :
-     1. FAQPage ne contient que la question dont la réponse est validée.
-        Les quatre autres seront ajoutées ici, mot pour mot identiques au
-        texte visible de la page, une fois rédigées avec l'artisan.
+     1. FAQPage reprend les cinq questions de la section #faq : toute
+        modification doit rester mot pour mot identique au texte visible.
      2. Pas d'AggregateRating : les deux avis n'ont pas de note chiffrée, et
         inventer une note exposerait à une pénalité Google.
      3. L'adresse retenue est Marsillargues (celle affichée sur le site).
@@ -276,7 +278,7 @@
           "name": "Comment se déroule une demande de devis, et est-il gratuit ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La demande se fait par téléphone au 06 16 69 92 06 ou par email à contact@ts-menuiserie.com. Une rencontre sur place permet ensuite de comprendre votre besoin, de prendre les mesures et de voir la configuration des lieux. Vous recevez enfin un devis détaillé, sans engagement de votre part."
+            "text": "Oui, le devis est gratuit et sans engagement. La demande se fait par téléphone au 06 16 69 92 06 ou par email à contact@ts-menuiserie.com. Une rencontre sur place permet ensuite de comprendre votre besoin, de prendre les mesures et de voir la configuration des lieux. Vous recevez enfin un devis détaillé."
           }
         },
         {
@@ -322,8 +324,8 @@
     <ul class="diapos">
       <li class="diapo" aria-label="Diapositive 1 sur 2">
         <div>
-          <p>Menuiserie sur mesure</p>
-          <h1>Créations uniques, selon vos envies</h1>
+          <p>Artisan Compagnon du Devoir à Marsillargues</p>
+          <h1>Menuisier sur mesure dans l’Hérault et le Gard</h1>
           <p>Chaque projet est pensé et fabriqué sur mesure, en fonction de vos besoins et de votre espace. Du mobilier personnalisé aux agencements intérieurs, bénéficiez d’un savoir-faire artisanal alliant tradition, précision et finitions soignées.</p>
           <p><a class="bouton" href="#contact">Me contacter</a></p>
         </div>
@@ -814,11 +816,11 @@
     <ul>
       <li>
         <img src="/assets/img/icons/compteur-chantiers.webp" width="64" height="64" loading="lazy" alt="">
-        <span data-counter="189">0</span> <span>Chantiers</span>
+        <span data-counter="189">189</span> <span>Chantiers</span>
       </li>
       <li>
         <img src="/assets/img/icons/compteur-clients.webp" width="64" height="64" loading="lazy" alt="">
-        <span data-counter="100">0</span>+ <span>Clients satisfaits</span>
+        <span data-counter="100">100</span>+ <span>Clients satisfaits</span>
       </li>
     </ul>
   </section>
@@ -864,7 +866,7 @@
     <p>TS Menuiserie intervient dans l’Hérault et le Gard, depuis son atelier situé au 6 boulevard Victor Hugo à Marsillargues (34590).</p>
 
     <h3>Comment se déroule une demande de devis, et est-il gratuit ?</h3>
-    <p>La demande se fait par téléphone au 06 16 69 92 06 ou par email à contact@ts-menuiserie.com. Une rencontre sur place permet ensuite de comprendre votre besoin, de prendre les mesures et de voir la configuration des lieux. Vous recevez enfin un devis détaillé, sans engagement de votre part.</p>
+    <p>Oui, le devis est gratuit et sans engagement. La demande se fait par téléphone au 06 16 69 92 06 ou par email à contact@ts-menuiserie.com. Une rencontre sur place permet ensuite de comprendre votre besoin, de prendre les mesures et de voir la configuration des lieux. Vous recevez enfin un devis détaillé.</p>
 
     <h3>Proposez-vous la pose et l’installation en plus de la fabrication ?</h3>
     <p>Oui. TS Menuiserie prend en charge le projet de bout en bout : conception du plan, fabrication en atelier, puis livraison et installation sur place. La pose est assurée par l’artisan qui a fabriqué la pièce, ce qui garantit un ajustement fidèle aux mesures relevées.</p>
@@ -913,7 +915,7 @@
       <li><a href="/mentions-legales.html">Mentions légales</a></li>
     </ul>
   </nav>
-  <p><small>TS Menuiserie 2025 ©</small></p>
+  <p><small>© 2024–2026 TS Menuiserie</small></p>
 </footer>
 
 <script src="/assets/js/menu.js" defer></script>
